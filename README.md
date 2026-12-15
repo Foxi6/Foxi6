@@ -1,16 +1,56 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Foxi_6 : admin sys, aviation militaire, motos et armement" width="100%">
+</p>
 
-<!--
-**Foxi6/Foxi6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Admin sys de métier</b> · passionné d'aviation militaire, de motos et d'armement
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```console
+Foxi_6:~$ whoami
+Foxi_6 — admin sys de métier, passionné de tout ce qui vole, roule ou fait du bruit
+
+Foxi_6:~$ cat ~/.passions
+informatique   serveurs, réseaux, scripts, automatisation
+aviation       aviation militaire et avions de chasse
+moto           mécanique, belles machines, routes qui tournent
+armement       mécanismes et histoire de l'armement
+
+Foxi_6:~$ cat ~/.favoris
+[avion]  Dassault Rafale
+  moteurs        2 × Safran M88-2, 75 kN
+  vitesse max    Mach 1,8
+  radar          Thales RBE2 à antenne active (AESA)
+  masse max      24,5 t au décollage
+  canon          Nexter 30M791 de 30 mm
+
+[arme]   KRISS Vector
+  calibre        .45 ACP (version d'origine)
+  système        Super V : le recul est renvoyé vers le bas
+  mécanisme      culasse fermée, culasse non calée à retard
+  cadence        ≈ 1 200 coups/min
+  chargeurs      Glock 21 : 13 coups, 30 avec extension
+
+[moto]   BMW S 1000 RR (2018)
+  moteur         4 cylindres en ligne, 999 cm³
+  puissance      199 ch à 13 500 tr/min
+  couple         113 N·m à 10 500 tr/min
+  poids          208 kg tous pleins faits
+  électronique   ABS Sport, contrôle de traction (TC), shifter up & down
+```
+
+### 🛠️ Boîte à outils
+
+![Linux](https://img.shields.io/badge/Linux-0b1912?style=for-the-badge&logo=linux&logoColor=3dff8f) ![Windows](https://img.shields.io/badge/Windows-0b1912?style=for-the-badge&labelColor=0b1912&color=0b1912) ![PowerShell](https://img.shields.io/badge/PowerShell-0b1912?style=for-the-badge&labelColor=0b1912&color=0b1912) ![Bash](https://img.shields.io/badge/Bash-0b1912?style=for-the-badge&logo=gnubash&logoColor=3dff8f) ![Git](https://img.shields.io/badge/Git-0b1912?style=for-the-badge&logo=git&logoColor=3dff8f) ![JavaScript](https://img.shields.io/badge/JavaScript-0b1912?style=for-the-badge&logo=javascript&logoColor=3dff8f)
+
+### 📂 Projets publics
+
+- [**omnis**](https://github.com/Foxi6/omnis) : bibliothèque numérique universelle, un temple du savoir à explorer.
+
+---
+
+<p align="center">
+  <i>«&nbsp;Il y a deux sortes d'admins&nbsp;: ceux qui font des sauvegardes, et ceux qui vont en faire.&nbsp;»</i>
+</p>
