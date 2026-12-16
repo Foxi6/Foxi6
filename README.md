@@ -43,11 +43,14 @@ Foxi_6:~$ cat ~/.favoris
 
 ### 🛠️ Boîte à outils
 
-![Linux](https://img.shields.io/badge/Linux-0b1912?style=for-the-badge&logo=linux&logoColor=3dff8f) ![Windows](https://img.shields.io/badge/Windows-0b1912?style=for-the-badge&labelColor=0b1912&color=0b1912) ![PowerShell](https://img.shields.io/badge/PowerShell-0b1912?style=for-the-badge&labelColor=0b1912&color=0b1912) ![Bash](https://img.shields.io/badge/Bash-0b1912?style=for-the-badge&logo=gnubash&logoColor=3dff8f) ![Git](https://img.shields.io/badge/Git-0b1912?style=for-the-badge&logo=git&logoColor=3dff8f) ![JavaScript](https://img.shields.io/badge/JavaScript-0b1912?style=for-the-badge&logo=javascript&logoColor=3dff8f)
+[![Linux](https://img.shields.io/badge/Linux-0b1912?style=for-the-badge&logo=linux&logoColor=3dff8f)](https://www.kernel.org/) [![Windows](https://img.shields.io/badge/Windows-0b1912?style=for-the-badge&labelColor=0b1912&color=0b1912)](https://www.microsoft.com/fr-fr/windows) [![PowerShell](https://img.shields.io/badge/PowerShell-0b1912?style=for-the-badge&labelColor=0b1912&color=0b1912)](https://learn.microsoft.com/fr-fr/powershell/) [![Bash](https://img.shields.io/badge/Bash-0b1912?style=for-the-badge&logo=gnubash&logoColor=3dff8f)](https://www.gnu.org/software/bash/) [![Git](https://img.shields.io/badge/Git-0b1912?style=for-the-badge&logo=git&logoColor=3dff8f)](https://git-scm.com/) [![JavaScript](https://img.shields.io/badge/JavaScript-0b1912?style=for-the-badge&logo=javascript&logoColor=3dff8f)](https://developer.mozilla.org/fr/docs/Web/JavaScript)
 
-### 📂 Projets publics
+### ✈️ Projets en cours
 
-- [**omnis**](https://github.com/Foxi6/omnis) : bibliothèque numérique universelle, un temple du savoir à explorer.
+<p align="center">
+  <a href="https://github.com/Foxi6/cadence-versions/releases/latest"><img src="assets/projet-cadence.svg" alt="Cadence : application sportive personnelle, 100 % locale. Avancement 80 %" width="49%"></a>
+  <a href="https://foxi6.github.io/omnis/"><img src="assets/projet-omnis.svg" alt="OMNIS : bibliothèque numérique immersive. Avancement 20 %" width="49%"></a>
+</p>
 
 ---
 
