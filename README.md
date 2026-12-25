@@ -52,6 +52,10 @@ Foxi_6:~$ cat ~/.favoris
   <a href="https://foxi6.github.io/academy/"><img src="assets/projet-academy.svg" alt="Academy : application Windows de guides et de conseils. Avancement 40 %" width="49%"></a>
 </p>
 
+<p align="center">
+  Academy, son site et cette page GitHub sont faits en <b>vibecoding</b>&nbsp;: une IA écrit, à partir de mes idées et de mes choix.
+</p>
+
 ---
 
 <p align="center">
