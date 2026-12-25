@@ -49,7 +49,7 @@ Foxi_6:~$ cat ~/.favoris
 
 <p align="center">
   <a href="https://github.com/Foxi6/cadence-versions/releases/latest"><img src="assets/projet-cadence.svg" alt="Cadence : application sportive personnelle, 100 % locale. Avancement 80 %" width="49%"></a>
-  <a href="https://github.com/Foxi6/academy-versions/releases/latest"><img src="assets/projet-academy.svg" alt="Academy : application Windows de guides et de conseils. Avancement 40 %" width="49%"></a>
+  <a href="https://foxi6.github.io/academy/"><img src="assets/projet-academy.svg" alt="Academy : application Windows de guides et de conseils. Avancement 40 %" width="49%"></a>
 </p>
 
 ---
